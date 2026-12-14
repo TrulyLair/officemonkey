@@ -5,9 +5,9 @@
 // @grant       GM.addStyle
 // @grant       GM.setClipboard
 // @grant       GM.openInTab
-// @version     0.5.0
+// @version     0.5.1
 // @author      -
-// @description 2023-11-17, 16:40:00 PM
+// @description 2026-12-14, 11:40:00 AM
 // @homepageURL https://trulylair.github.io/officemonkey/
 // @downloadURL https://trulylair.github.io/officemonkey/contact.user.js
 // @require     https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.4/jquery.min.js
