@@ -291,7 +291,7 @@ function stripPhoneResults(digits) {
 // input changes and display in a button which fills the Amt Collected field.
 function setupAmtCollectedCalculator() {
   // Current collected percentage
-  const collectFraction = 0.225;
+  const collectFraction = 0.20;
   const amtBookedInput = $y("#fees_amt_booked input");
   if (amtBookedInput) {
     const amtCollectedInput = $y("#fees_amt_collected input");
